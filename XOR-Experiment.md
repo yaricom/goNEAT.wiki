@@ -88,4 +88,6 @@ The **efficiency score** is calculated to give higher scores based on the follow
 Additionally, to help with a detailed analysis of the algorithm performance, the collected experimental data saved to the 'XOR.npz' file. This file saved using Numpy NPZ file format, allowing us to analyze it using plenty of available statistics libraries.
 
 For example, the collected data samples can visualized using [Matplotlib](https://matplotlib.org) as follows:
+![The XOR results plot](https://github.com/yaricom/goNEAT/blob/master/contents/xor_results_plot.png)
 
+We provide example of the [Jupyter notebook](https://github.com/yaricom/goNEAT/blob/master/contents/notebooks/experiments_results.ipynb), which can be used to analyse the collected data samples.
