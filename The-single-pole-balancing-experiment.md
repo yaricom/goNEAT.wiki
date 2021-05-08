@@ -70,4 +70,65 @@ Efficiency score:               11.135725
 
 As you can see from the statistics above, the NEAT algorithm is _extremely effective_ in finding a successful solver for pole balancing. It was able to find a solver in all trials compared to the XOR problem, where only about 90 percent of the trials were solved.
 
+It is interesting to find how the population size affects the performance of the algorithm. To find this, we are going to run this experiment using a population of 1'000 organisms. Use the following command to run mentioned evaluation:
+
+```bash
+cd $GOPATH/src/github.com/yaricom/goNEAT
+go run executor.go -out ./out/pole1 -context ./data/pole1_1000.neat -genome ./data/pole1startgenes -experiment cart_pole
+```
+
+The commands above produce the following console outputs:
+```
+Solved 100 trials from 100, success rate: 1.000000
+Random seed: 1620480184
+Average
+        Trial duration:         296.815693ms
+        Epoch duration:         142.432241ms
+        Generations/trial:      2.5
+
+Champion found in 23 trial run
+        Winner Nodes:           7
+        Winner Genes:           10
+        Winner Evals:           2543
+
+        Diversity:              40
+        Complexity:             16
+        Age:                    2
+        Fitness:                1.000000
+
+Average among winners
+        Winner Nodes:           7.0
+        Winner Genes:           10.3
+        Winner Evals:           1936.6
+        Generations/trial:      2.5
+
+        Diversity:              64.660000
+        Complexity:             17.170000
+        Age:                    1.450000
+        Fitness:                1.000000
+
+Averages for all organisms evaluated during experiment
+        Diversity:              26.504369
+        Complexity:             17.313629
+        Age:                    1.120346
+        Fitness:                0.160989
+
+Efficiency score:               11.480676
+
+>>> Start genome file:  ./data/pole1startgenes
+>>> Configuration file: ./data/pole1_1000.neat
+
+``` 
+
+By comparing the number of generations per trial for both experiments (10.9 and 2.5), you can see that increasing population size effectively increases the algorithm's performance. Furthermore, with 1'000 organisms in the population of solvers, the solution is often found in the NULL, i.e., within the initial random population.
+
+In both single pole-balancing configurations described above, the optimal genome of the winner organism consists of seven nodes and ten genes.
+
+The seven network nodes have the following meaning:
+* Node #1 is a bias
+* Nodes #2-5 are sensors receiving system state: X position, acceleration among X, pole angle, and pole angular velocity
+* Nodes #6, 7 are output nodes signaling the action that should be applied to the system to balance a single pole at each simulation step, i.e., the force direction. The applied force direction depends on the relative strength of activations of both output neurons. If activation of the first output neuron (6th node) greater than activation of the second neuron (7th node), then the positive force direction is applied. Otherwise, the negative force direction is applied.
+
+The ten genes are precisely the number of links required to connect FIVE input sensor nodes with TWO output neuron nodes (5x2).
+
 Next, we will evaluate the algorithm against a more advanced variant of the pole balancing problem: double-pole balancing.
