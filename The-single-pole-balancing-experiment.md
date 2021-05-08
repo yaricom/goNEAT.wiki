@@ -131,4 +131,4 @@ The seven network nodes have the following meaning:
 
 The ten genes are precisely the number of links required to connect five input sensor nodes with two output neuron nodes (5x2).
 
-Next, we will evaluate the algorithm against a more advanced variant of the pole balancing problem: double-pole balancing.
+Next, we will evaluate the algorithm against a more advanced variant of the pole balancing problem: [Double-Pole Balancing](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments).
