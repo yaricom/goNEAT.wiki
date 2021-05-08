@@ -23,7 +23,7 @@ cd $GOPATH/src/github.com/yaricom/goNEAT
 go run executor.go -out ./out/pole1 -context ./data/pole1_150.neat -genome ./data/pole1startgenes -experiment cart_pole
 ```
 
-The above command will execute 100 trials of a single pole-balancing experiment within 100 generations with a population of 150 organisms. The executor will save the results of the experiment in the output directory.
+The above command will execute 100 trials of a single pole-balancing experiment within 100 generations with a population of **150 organisms**. The executor will save the results of the experiment in the output directory.
 
 The console output will look similar to the following:
 
@@ -70,7 +70,7 @@ Efficiency score:               11.135725
 
 As you can see from the statistics above, the NEAT algorithm is _extremely effective_ in finding a successful solver for pole balancing. It was able to find a solver in all trials compared to the XOR problem, where only about 90 percent of the trials were solved.
 
-It is interesting to find how the population size affects the performance of the algorithm. To find this, we are going to run this experiment using a population of 1'000 organisms. Use the following command to run mentioned evaluation:
+It is interesting to find how the population size affects the performance of the algorithm. To find this, we are going to run this experiment using a population of **1'000 organisms**. Use the following command to run mentioned evaluation:
 
 ```bash
 cd $GOPATH/src/github.com/yaricom/goNEAT
@@ -129,6 +129,6 @@ The seven network nodes have the following meaning:
 * Nodes #2-5 are sensors receiving system state: X position, acceleration among X, pole angle, and pole angular velocity
 * Nodes #6, 7 are output nodes signaling the action that should be applied to the system to balance a single pole at each simulation step, i.e., the force direction. The applied force direction depends on the relative strength of activations of both output neurons. If activation of the first output neuron (6th node) greater than activation of the second neuron (7th node), then the positive force direction is applied. Otherwise, the negative force direction is applied.
 
-The ten genes are precisely the number of links required to connect FIVE input sensor nodes with TWO output neuron nodes (5x2).
+The ten genes are precisely the number of links required to connect five input sensor nodes with two output neuron nodes (5x2).
 
 Next, we will evaluate the algorithm against a more advanced variant of the pole balancing problem: double-pole balancing.
