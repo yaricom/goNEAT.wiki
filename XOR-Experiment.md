@@ -91,3 +91,69 @@ For example, the collected data samples can visualized using [Matplotlib](https:
 ![The XOR results plot](https://github.com/yaricom/goNEAT/blob/master/contents/xor_results_plot.png)
 
 We provide example of the [Jupyter notebook](https://github.com/yaricom/goNEAT/blob/master/contents/notebooks/experiments_results.ipynb), which can be used to analyse the collected data samples.
+
+## The XOR experiment with disconnected inputs in the start genome
+
+This experiment will use the start genome with inputs disconnected from outputs to check the NEAT algorithm's ability to evolve the hidden nodes and create missed connections between input nodes and the rest of the network.
+
+To run this experiment execute the following commands:
+
+```bash
+cd $GOPATH/src/github.com/yaricom/goNEAT
+go run executor.go -out ./out/xor_disconnected -context ./data/xor.neat -genome ./data/xordisconnectedstartgenes -experiment XOR
+```
+
+Or use Makefile provided with algorithm as follows:
+
+```bash
+cd $GOPATH/src/github.com/yaricom/goNEAT
+make run-xor-disconnected
+```
+
+This command will execute 100 trials of the XOR (disconnected) experiment with 100 evolutionary epochs per trial. The results of the experiment execution will be saved into the _output_ directory as in the previous experiment.
+
+The experiment sometimes fails to produce a successful XOR solver over 100 generations, but the algorithm finds the successful solution most of the time. This experiment confirms that the algorithm can grow required hidden units and restore input connections as needed.
+
+The example output of the command as following:
+```
+Solved 87 trials from 100, success rate: 0.870000
+Random seed: 1620477873
+Average
+        Trial duration:         374.029795ms
+        Epoch duration:         2.387591ms
+        Generations/trial:      64.4
+
+Champion found in 62 trial run
+        Winner Nodes:           7
+        Winner Genes:           16
+        Winner Evals:           12145
+
+        Diversity:              48
+        Complexity:             23
+        Age:                    17
+        Fitness:                16.000000
+
+Average among winners
+        Winner Nodes:           7.1
+        Winner Genes:           13.6
+        Winner Evals:           11729.7
+        Generations/trial:      59.1
+
+        Diversity:              43.804598
+        Complexity:             20.689655
+        Age:                    26.747126
+        Fitness:                15.813548
+
+Averages for all organisms evaluated during experiment
+        Diversity:              25.899478
+        Complexity:             12.126319
+        Age:                    16.395136
+        Fitness:                7.362373
+
+Efficiency score:               10.661602
+
+>>> Start genome file:  ./data/xordisconnectedstartgenes
+>>> Configuration file: ./data/xor.neat
+```
+
+As we can see from the output above, the NEAT algorithm is slightly less effective with this experiment. The calculated efficiency score is lower than in the previous experiment: 10.661602 against 11.002143.
