@@ -3,3 +3,7 @@
 * [Disconnected Inputs](https://github.com/yaricom/goNEAT/wiki/XOR-Experiment#the-xor-experiment-with-disconnected-inputs-in-the-start-genome)
 
 [Single-Pole Balancing Experiment](https://github.com/yaricom/goNEAT/wiki/The-single-pole-balancing-experiment)
+
+[Double-Pole Balancing Experiment](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments)
+* [Markovian with known velocities](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments#the-double-pole-balancing-markovian-experiment-known-velocity)
+* [Non-Markovian with excluded velocities](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments#the-double-pole-balancing-non-markovian-experiment-excluding-velocity-information)
