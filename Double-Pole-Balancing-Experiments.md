@@ -176,3 +176,5 @@ genomeend 357
 ```
 
 Additionally, you can notice the higher efficiency score of the algorithm with the Non-Markovian type of the double-pole balancing experiment compared to the Markovian type. The higher score determined by more straightforward genome configuration found, i.e., having the lower complexity.
+
+You can find detailed analysis of the experiment data samples at [Jupyter Notebook](https://github.com/yaricom/goNEAT/blob/master/contents/notebooks/experiments_results.ipynb)
