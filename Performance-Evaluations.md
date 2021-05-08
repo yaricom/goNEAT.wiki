@@ -1,5 +1,3 @@
-# Performance Evaluations
-
 The basic system's performance is evaluated by two kind of experiments:
 
 1. The XOR experiment which test whether topology augmentation actually happens by NEAT algorithm. To build XOR solving network the NEAT algorithm should grow new hidden unit in the provided start genome.
