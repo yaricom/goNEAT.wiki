@@ -7,3 +7,5 @@
 [Double-Pole Balancing Experiment](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments)
 * [Markovian with known velocities](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments#the-double-pole-balancing-markovian-experiment-known-velocity)
 * [Non-Markovian with excluded velocities](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments#the-double-pole-balancing-non-markovian-experiment-excluding-velocity-information)
+
+[Jupyter Notebook with analysis](https://github.com/yaricom/goNEAT/blob/master/contents/notebooks/experiments_results.ipynb)
