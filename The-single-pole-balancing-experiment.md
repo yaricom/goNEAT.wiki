@@ -124,6 +124,8 @@ By comparing the number of generations per trial for both experiments (10.9 and 
 
 In both single pole-balancing configurations described above, the optimal genome of the winner organism consists of seven nodes and ten genes.
 
+### Network Nodes
+
 The seven network nodes have the following meaning:
 * Node #1 is a bias
 * Nodes #2-5 are sensors receiving system state: X position, acceleration among X, pole angle, and pole angular velocity
