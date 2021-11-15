@@ -7,7 +7,7 @@ At each trial of the XOR experiment if winner was found the following files are 
 * the winner's phenotype serialized into CytoscapeJS format (`xor_winner_genome_x-x.cyjs`)
 * the winner's phenotype serialized into GraphViz DOT format (`xor_winner_genome_x-x.dot`)
 
-Subsequently, the phenotype network serialized into CytoscapeJS format can be used to produce beautiful graph visualization as follows.
+Subsequently, the phenotype network serialized into `CytoscapeJS` format can be used to produce beautiful graph visualization as follows.
 
 ![The XOR winner phenotype](contents/xor/xor_winner_phenome_6-11.svg)
 
@@ -20,3 +20,12 @@ The legend for the image above as following:
 * yellow circle in the middle is to represent the `bias node`
 * green hexagons is to represent `hidden node`s
 * magenta circle at the bottom is to represent the `output node`
+* the size of the node depends on number of edges connected with it
+
+## Single Pole-Balancing experiment
+
+This experiment also saves winner's phenotype in `CytoscapeJS` format at each trial. Next, you can find visualization of the optimal single pole-balancer's phenotype.
+
+![The single pole-balancing winner phenotype](contents/pole1/pole1_winner_phenome_7-13.svg)
+
+As you can see, the NEAT algorithm was able to find successful solver which doesn't even have any hidden node.
