@@ -29,4 +29,4 @@ This experiment also saves winner's phenotype in `CytoscapeJS` format at each tr
 ![The single pole-balancing winner phenotype](contents/pole1/pole1_winner_phenome_7-13.svg)
 
 As you can see, the NEAT algorithm was able to find successful solver which doesn't even have any hidden node. 
-The legend for the above image is the same as for XOR experiment. The meaning of the network nodes by identifiers can be found at [single pole-balancing network nodes description](https://github.com/yaricom/goNEAT/wiki/The-single-pole-balancing-experiment#network-nodes).
+The legend for the above image is the same as for XOR experiment. The meaning of the network nodes by identifiers can be found at [single pole-balancing network graph description](https://github.com/yaricom/goNEAT/wiki/The-single-pole-balancing-experiment#winners-network-graph).
