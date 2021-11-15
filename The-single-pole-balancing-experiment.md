@@ -127,9 +127,13 @@ In both single pole-balancing configurations described above, the optimal genome
 ### Network Nodes
 
 The seven network nodes have the following meaning:
-* Node #1 is a bias
-* Nodes #2-5 are sensors receiving system state: X position, acceleration among X, pole angle, and pole angular velocity
-* Nodes #6, 7 are output nodes signaling the action that should be applied to the system to balance a single pole at each simulation step, i.e., the force direction. The applied force direction depends on the relative strength of activations of both output neurons. If activation of the first output neuron (6th node) greater than activation of the second neuron (7th node), then the positive force direction is applied. Otherwise, the negative force direction is applied.
+* **#1** is a bias
+* **#2-5** are sensors receiving input system state in following order: 
+  * cart's X position, 
+  * cart's acceleration among X, 
+  * pole's angle, 
+  * pole's angular velocity.
+* **#6** and **#7** are output nodes signaling the action that should be applied to the system to balance a single pole at each simulation step, i.e., the force direction. The applied force direction depends on the relative strength of activations of both output neurons. If activation of the first output neuron (`6th node`) greater than activation of the second neuron (`7th node`), then the positive force direction is applied. Otherwise, the negative force direction is applied.
 
 The ten genes are precisely the number of links required to connect five input sensor nodes with two output neuron nodes (5x2).
 
