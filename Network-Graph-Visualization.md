@@ -1,1 +1,22 @@
 With support for [CytoscapeJS](https://js.cytoscape.org) serialization format now it become possible for easy visualization of the produced `Network graphs` encoding the `Phenotypes` of the organisms.
+
+## XOR experiment
+
+At each trial of the XOR experiment if winner was found the following files are saved into output directory:
+* the winner genome (`xor_winner_genome_x-x`)
+* the winner's phenotype serialized into CytoscapeJS format (`xor_winner_genome_x-x.cyjs`)
+* the winner's phenotype serialized into GraphViz DOT format (`xor_winner_genome_x-x.dot`)
+
+Subsequently, the phenotype network serialized into CytoscapeJS format can be used to produce beautiful graph visualization as follows.
+
+![The XOR winner phenotype](contents/xor/xor_winner_phenome_6-11.svg)
+
+The image above was created using [Cytoscape App](https://cytoscape.org) which can be freely downloaded and supports all major OS.
+
+Current implementation allows you to serialize phenotype either using default `goNEAT` style or to provide your own style. For details, please refer to the documentation of the [`formats`](https://pkg.go.dev/github.com/yaricom/goNEAT/v2/neat/network/formats "formats") package.
+
+The legend for the image above as following:
+* blue diamonds at the top is to represent two `input node`s
+* yellow circle in the middle is to represent the `bias node`
+* green hexagons is to represent `hidden node`s
+* magenta circle at the bottom is to represent the `output node`
