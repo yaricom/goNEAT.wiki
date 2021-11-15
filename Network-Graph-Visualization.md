@@ -37,4 +37,4 @@ Also, we have included visualization of the double pole-balancing experiment (Ma
 
 ![The double pole-balancing winner phenotype](contents/pole2_markov/pole2_winner_phenome_12-20.svg)
 
-From the image above, you can see that phenotype of the successful double pole-balancing solver is more complex than in previous examples. You can find description of the input/output nodes at 
+From the image above, you can see that phenotype of the successful double pole-balancing solver is more complex than in previous examples. You can find description of the input/output nodes at [double pole-balancing experiment page](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments#the-double-pole-balancing-markovian-experiment-known-velocity). The visual presentation's legend is the same as in previous examples.
