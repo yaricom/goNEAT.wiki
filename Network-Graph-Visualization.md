@@ -1,0 +1,1 @@
+With support for [CytoscapeJS](https://js.cytoscape.org) serialization format now it become possible for easy visualization of the produced `Network graphs` encoding the `Phenotypes` of the organisms.
