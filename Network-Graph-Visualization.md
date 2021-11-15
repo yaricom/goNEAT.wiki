@@ -30,3 +30,11 @@ This experiment also saves winner's phenotype in `CytoscapeJS` format at each tr
 
 As you can see, the NEAT algorithm was able to find successful solver which doesn't even have any hidden node. 
 The legend for the above image is the same as for XOR experiment. The meaning of the network nodes by identifiers can be found at [single pole-balancing network graph description](https://github.com/yaricom/goNEAT/wiki/The-single-pole-balancing-experiment#winners-network-graph).
+
+## Doble Pole-Balancing experiment (Markovian)
+
+Also, we have included visualization of the double pole-balancing experiment (Markovian version with known velocities). 
+
+![The double pole-balancing winner phenotype](contents/pole2_markov/pole2_winner_phenome_12-20.svg)
+
+From the image above, you can see that phenotype of the successful double pole-balancing solver is more complex than in previous examples. You can find description of the input/output nodes at 
