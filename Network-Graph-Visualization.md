@@ -9,7 +9,7 @@ At each trial of the XOR experiment if winner was found the following files are 
 
 Subsequently, the phenotype network serialized into `CytoscapeJS` format can be used to produce beautiful graph visualization as follows.
 
-![The XOR winner phenotype](contents/xor/xor_winner_phenome_6-11.svg)
+![The XOR winner phenotype](https://github.com/yaricom/goNEAT/blob/master/contents/xor/xor_winner_phenome_6-11.svg)
 
 The image above was created using [Cytoscape App](https://cytoscape.org) which can be freely downloaded and supports all major OS.
 
@@ -26,7 +26,7 @@ The legend for the image above as following:
 
 This experiment also saves winner's phenotype in `CytoscapeJS` format at each trial. Next, you can find visualization of the optimal single pole-balancer's phenotype.
 
-![The single pole-balancing winner phenotype](contents/pole1/pole1_winner_phenome_7-13.svg)
+![The single pole-balancing winner phenotype](https://github.com/yaricom/goNEAT/blob/master/contents/pole1/pole1_winner_phenome_7-13.svg)
 
 As you can see, the NEAT algorithm was able to find successful solver which doesn't even have any hidden node. 
 The legend for the above image is the same as for XOR experiment. The meaning of the network nodes by identifiers can be found at [single pole-balancing network graph description](https://github.com/yaricom/goNEAT/wiki/The-single-pole-balancing-experiment#winners-network-graph).
@@ -35,6 +35,6 @@ The legend for the above image is the same as for XOR experiment. The meaning of
 
 Also, we have included visualization of the double pole-balancing experiment (Markovian version with known velocities). 
 
-![The double pole-balancing winner phenotype](contents/pole2_markov/pole2_winner_phenome_12-20.svg)
+![The double pole-balancing winner phenotype](https://github.com/yaricom/goNEAT/blob/master/contents/pole2_markov/pole2_winner_phenome_12-20.svg)
 
 From the image above, you can see that phenotype of the successful double pole-balancing solver is more complex than in previous examples. You can find description of the input/output nodes at [double pole-balancing experiment page](https://github.com/yaricom/goNEAT/wiki/Double-Pole-Balancing-Experiments#the-double-pole-balancing-markovian-experiment-known-velocity). The visual presentation's legend is the same as in previous examples.
